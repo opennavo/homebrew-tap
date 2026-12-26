@@ -1,6 +1,6 @@
 cask "opennavo" do
-  version "0.1.38"
-  sha256 "5144296dbf51e1e9c91604b8588eb6d2a60188dbdb966dd576fa50676f743f98"
+  version "0.1.47"
+  sha256 "9fa523e9322ff0132097a26cfdb88c6ef5d77479105e2290f4720807dd063b91"
 
   url "https://github.com/opennavo/OpenNavo/releases/download/desktop-v#{version}/OpenNavo_#{version}_universal.dmg"
   name "OpenNavo"
